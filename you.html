@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Sederhana</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+        .form-container {
+            width: 400px;
+            margin: 50px auto;
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        button {
+            margin-top: 15px;
+            padding: 10px;
+            width: 100%;
+            border: none;
+            background-color: #4CAF50;
+            color: white;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>form untuk masss</h2>
+    <form action="https://formsubmit.co/acasanzz09@gmail.com" method="POST">
+
+         <label>persentase cinta:</label>
+         <p6>tolong isi yang jujur ya sayangggg</p6>
+        <select name="persentase">
+            <option value="">-- isi hati mas --</option>
+            <option value="masih 100%">masih 100%</option>
+            <option value="80%">80%</option>
+            <option value="60%">60%</option>
+            <option value="40%">40%</option>
+            <option value="15%">15%</option>
+            <option value="dibawah 10%">dibawah 10%</option>
+        </select>
+
+        <label>Nama:</label>
+        <input type="text" name="nama" placeholder="Masukkan nama" required>
+
+        <label>Email:</label>
+        <input type="email" name="email" placeholder="Masukkan email" required>
+
+        <label>Umur:</label>
+        <input type="number" name="umur" placeholder="Masukkan umur">
+
+        <label>Saran:</label>
+        <textarea name="saran" rows="4" placeholder="Tulis saran..."></textarea>
+
+        <button type="submit">Kirim</button>
+    </form>
+</div>
+
+</body>
+</html>
+
